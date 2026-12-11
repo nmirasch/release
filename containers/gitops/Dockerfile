@@ -1,5 +1,5 @@
 # Build Stage
-FROM  registry.redhat.io/rhel8/go-toolset:1.24.6 AS builder
+FROM  registry.redhat.io/rhel8/go-toolset:1.26.11-1796906311 AS builder
 USER root
 
 COPY sources/gitops-backend /workspace
