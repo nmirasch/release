@@ -15,7 +15,7 @@
 # ------------------------------------------------------------------------
 
 # --- start build stage #1
-FROM registry.redhat.io/rhel8/go-toolset:1.24.6 as builder
+FROM registry.redhat.io/rhel8/go-toolset:1.27.5-1798099774 as builder
 USER root
 
 COPY sources/dex /app/dex
